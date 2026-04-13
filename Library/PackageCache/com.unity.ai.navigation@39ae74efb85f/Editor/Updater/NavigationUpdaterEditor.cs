@@ -1,20 +1,3 @@
-using Unity.AI.Navigation.Editor.Converter;
-using UnityEditor;
-using UnityEngine;
-
-namespace Unity.AI.Navigation.Updater
-{
-    internal static class NavigationUpdaterEditor
-    {
-        [MenuItem("Window/AI/Navigation Updater", false, 50)]
-        public static void ShowWindow()
-        {
-            var wnd = EditorWindow.GetWindow<SystemConvertersEditor>();
-            wnd.titleContent = new GUIContent("Navigation Updater");
-            wnd.DontSaveToLayout(wnd);
-            wnd.maxSize = new Vector2(650f, 4000f);
-            wnd.minSize = new Vector2(650f, 400f);
-            wnd.Show();
-        }
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:66ced6f907aec990239075d866bd5f98f6d18f4cc62f2464eeaed96f6a55e3a0
+size 616

@@ -1,33 +1,3 @@
-﻿namespace UnityEngine.ProBuilder.KdTree
-{
-	interface ITypeMath<T>
-	{
-		int Compare(T a, T b);
-
-		T MinValue { get; }
-
-		T MaxValue { get; }
-
-		T Min(T a, T b);
-
-		T Max(T a, T b);
-
-		bool AreEqual(T a, T b);
-
-		bool AreEqual(T[] a, T[] b);
-
-		T Add(T a, T b);
-
-		T Subtract(T a, T b);
-
-		T Multiply(T a, T b);
-
-		T Zero { get; }
-
-		T NegativeInfinity { get; }
-
-		T PositiveInfinity { get; }
-
-		T DistanceSquaredBetweenPoints(T[] a, T[] b);
-	}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:924a1a272dac640bf4a51c56bbfa4ebecc8f77bddec6dd25426fd118ba3fa27c
+size 448

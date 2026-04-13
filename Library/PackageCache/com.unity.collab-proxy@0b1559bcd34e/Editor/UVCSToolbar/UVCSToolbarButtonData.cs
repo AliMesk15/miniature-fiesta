@@ -1,27 +1,3 @@
-using UnityEngine;
-
-using PlasticGui;
-using Unity.PlasticSCM.Editor.UI;
-
-namespace Unity.PlasticSCM.Editor.Toolbar
-{
-    internal class UVCSToolbarButtonData
-    {
-        internal bool IsVisible { get; set; }
-        internal string Text { get; set; }
-        internal string Tooltip { get; set; }
-        internal Texture Icon { get; set; }
-
-        internal static UVCSToolbarButtonData BuildDefault()
-        {
-            return new UVCSToolbarButtonData
-            {
-                Text = PlasticLocalization.Name.UnityVCS.GetString(),
-                Tooltip = PlasticLocalization.Name.UseUnityVersionControlToManageYourProject.GetString(),
-                Icon = Images.GetPlasticViewIcon(),
-                IsVisible = UVCSToolbarButtonIsShownPreference.IsEnabled() &&
-                            UVCSPluginIsEnabledPreference.IsEnabled(),
-            };
-        }
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:a63a4c9e47bd98cd54d1a09eb93b172557a33413e9ce95063905f28b7617c710
+size 884

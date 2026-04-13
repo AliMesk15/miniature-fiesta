@@ -1,12 +1,3 @@
-using Unity.AI.Navigation.Editor.Converter;
-
-namespace Unity.AI.Navigation.Updater
-{
-    internal sealed class NavigationConverterContainer : SystemConverterContainer
-    {
-        public override string name => "Navigation Updater";
-        public override string info => "* Converts scenes baked with the built-in NavMesh to the component-based version.\n" +
-                                       "* Replaces Navigation Static flags with NavMeshModifier components.\n" +
-                                       "* Turns OffMesh Link components into NavMesh Link components and preserves their properties.";
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:b1fb6ca9c1be08120a6971d92aacaa656a6a780392cc7594521cf41cb0571201
+size 617

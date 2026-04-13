@@ -1,32 +1,3 @@
-
-namespace EJETAGame
-{
-    using TMPro;
-    using Unity.VisualScripting;
-    using UnityEngine;
-
-    public class InteractionText : MonoBehaviour
-    {
-        public static InteractionText instance { get; private set; }
-
-        public TextMeshProUGUI textAppear;
-        private void Awake()
-        {
-            if(instance!= null && instance != this)
-            {
-                Destroy(this);
-            }
-            else
-            {
-                instance = this;
-            }
-        }
-
-        public void SetText(string text)
-        {
-            textAppear.SetText(text);
-        }
-
-    }
-
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:5e0de53b64c09e8be1bb24a8c8772e495ae2234c279a9894c477a97bea2616d1
+size 643

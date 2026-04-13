@@ -1,36 +1,3 @@
-using UnityEngine.ProBuilder;
-using UnityEngine;
-
-namespace UnityEditor.ProBuilder.Actions
-{
-    sealed class OpenLightmapUVEditor : MenuAction
-    {
-        public override ToolbarGroup group { get { return ToolbarGroup.Tool; } }
-        public override string iconPath => string.Empty;
-        public override Texture2D icon => null;
-        public override TooltipContent tooltip { get { return s_Tooltip; } }
-        public override string menuTitle { get { return "Lightmap UV Editor"; } }
-
-        static readonly TooltipContent s_Tooltip = new TooltipContent
-            (
-                "Lightmap UV Editor",
-                ""
-            );
-
-        public override bool enabled
-        {
-            get { return true; }
-        }
-
-        public override bool hidden
-        {
-            get { return true; }
-        }
-
-        protected override ActionResult PerformActionImplementation()
-        {
-            EditorWindow.GetWindow<LightmapUVEditor>(true, "Lightmap UV Editor", true).position = LightmapUVEditor.desiredPosition;
-            return new ActionResult(ActionResult.Status.Success, "Open Lightmap UV Editor Window");
-        }
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:d5f5845b78278b14fb6467467740c5289dba17def20c6c33b31d5c30f71509ea
+size 1164

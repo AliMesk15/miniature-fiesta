@@ -1,32 +1,3 @@
-using UnityEngine;
-using UnityEditor;
-using UnityEngine.ProBuilder;
-
-namespace UnityEditor.ProBuilder
-{
-    /// <inheritdoc />
-    /// <summary>
-    /// Inspector for working with lightmap UV generation params.
-    /// </summary>
-    [CanEditMultipleObjects]
-    sealed class UnwrapParametersEditor : Editor
-    {
-        SerializedProperty m_UnwrapParametersProperty;
-        GUIContent m_UnwrapParametersContent = new GUIContent("Lightmap UV Settings", "Settings for how Unity unwraps the UV2 (lightmap) UVs");
-
-        void OnEnable()
-        {
-            m_UnwrapParametersProperty = serializedObject.FindProperty("m_UnwrapParameters");
-        }
-
-        public override void OnInspectorGUI()
-        {
-            if (!serializedObject.isValid)
-                return;
-
-            serializedObject.Update();
-            EditorGUILayout.PropertyField(m_UnwrapParametersProperty, m_UnwrapParametersContent, true);
-            serializedObject.ApplyModifiedProperties();
-        }
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:fa44e22e6ca7e56bd4d17c135a15e9204c39f1bbaa81215e33e9c839bc1f1c23
+size 994

@@ -1,27 +1,3 @@
-using UnityEngine;
-
-namespace UnityEngine.ProBuilder
-{
-    /// <summary>
-    /// The results of a raycast hit.
-    /// </summary>
-    sealed class RaycastHit
-    {
-        public float distance;
-        public Vector3 point;
-        public Vector3 normal;
-        public int face;
-
-        public RaycastHit(
-            float distance,
-            Vector3 point,
-            Vector3 normal,
-            int face)
-        {
-            this.distance = distance;
-            this.point = point;
-            this.normal = normal;
-            this.face = face;
-        }
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:e45f9e51b70720a3ae69340a521f036695ebf52864a3464865be45769cb2ed6a
+size 576

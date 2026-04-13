@@ -1,28 +1,3 @@
-{
-    "name": "Unity.ProBuilder",
-    "references": [
-        "Unity.ProBuilder.Poly2Tri",
-        "Unity.ProBuilder.KdTree",
-        "Unity.RenderPipelines.HighDefinition.Runtime"
-    ],
-    "includePlatforms": [],
-    "excludePlatforms": [],
-    "allowUnsafeCode": false,
-    "overrideReferences": false,
-    "precompiledReferences": [],
-    "autoReferenced": true,
-    "defineConstraints": [],
-    "versionDefines": [
-        {
-            "name": "com.unity.render-pipelines.high-definition",
-            "expression": "7.1.0",
-            "define": "HDRP_7_1_0_OR_NEWER"
-        },
-        {
-            "name": "com.unity.modules.particlesystem",
-            "expression": "1.0.0",
-            "define": "USING_PARTICLE_SYSTEM"
-        }
-    ],
-    "noEngineReferences": false
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:746771b0abb169f6db31406719c52536fea2ee47e2cd134b6a8e554c303eeed4
+size 784

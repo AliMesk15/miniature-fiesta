@@ -1,27 +1,3 @@
-{
-    "name": "Unity.ProBuilder.AddOns.Editor",
-    "rootNamespace": "",
-    "references": [
-        "Unity.ProBuilder",
-        "Unity.ProBuilder.Editor",
-        "Unity.Formats.Fbx.Editor",
-        "Autodesk.Fbx"
-    ],
-    "includePlatforms": [
-        "Editor"
-    ],
-    "excludePlatforms": [],
-    "allowUnsafeCode": false,
-    "overrideReferences": false,
-    "precompiledReferences": [],
-    "autoReferenced": true,
-    "defineConstraints": [],
-    "versionDefines": [
-        {
-            "name": "com.unity.formats.fbx",
-            "expression": "4.0.0",
-            "define": "FBX_EXPORTER"
-        }
-    ],
-    "noEngineReferences": false
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:9dd5a24e9bdad47e717c1e8b9fa2b03749c64b078ed714e3d6e8b82fd2fa7c9f
+size 654

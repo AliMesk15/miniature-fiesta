@@ -1,30 +1,3 @@
-﻿using UnityEngine;
-
-using UnityGenericMenu = UnityEditor.GenericMenu;
-
-namespace Unity.PlasticSCM.Editor.UnityInternals.UnityEditor
-{
-    internal class GenericMenu
-    {
-        internal class MenuItem
-        {
-            internal object InternalObject;
-
-            internal GUIContent content => GetContent(this);
-            internal UnityGenericMenu.MenuFunction func => GetFunc(this);
-
-            internal MenuItem(object menuItem)
-            {
-                InternalObject = menuItem;
-            }
-
-            internal delegate GUIContent GetContentDelegate(MenuItem menuItem);
-
-            internal static GetContentDelegate GetContent { get; set; }
-
-            internal delegate UnityGenericMenu.MenuFunction GetFuncDelegate(MenuItem menuItem);
-
-            internal static GetFuncDelegate GetFunc { get; set; }
-        }
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:a784c64c09a4e1dab19e9395837debe0c69632a5c926c66d902cc0f1ae424d1b
+size 851

@@ -1,28 +1,3 @@
-using System;
-using System.Collections.Generic;
-using UnityEngine;
-
-namespace UnityEngine.ProBuilder
-{
-    static class MaterialUtility
-    {
-        internal static List<Material> s_MaterialArray = new List<Material>();
-
-        internal static int GetMaterialCount(Renderer renderer)
-        {
-            s_MaterialArray.Clear();
-            renderer.GetSharedMaterials(s_MaterialArray);
-            return s_MaterialArray.Count;
-        }
-
-        internal static Material GetSharedMaterial(Renderer renderer, int index)
-        {
-            s_MaterialArray.Clear();
-            renderer.GetSharedMaterials(s_MaterialArray);
-            var count = s_MaterialArray.Count;
-            if (count < 1)
-                return null;
-            return s_MaterialArray[Math.Clamp(index, 0, count - 1)];
-        }
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:64a80b4bafc354b7d57d0637c07121a64ea41b9976d2ccd66d1ce9272b2e7cd6
+size 820

@@ -1,18 +1,3 @@
-﻿using System.Collections.Generic;
-
-using UnityGenericMenu = UnityEditor.GenericMenu;
-
-namespace Unity.PlasticSCM.Editor.UnityInternals.UnityEditor
-{
-    internal static class GenericMenuExtensions
-    {
-        internal static List<GenericMenu.MenuItem> menuItems(this UnityGenericMenu genericMenu)
-        {
-            return GetMenuItems(genericMenu);
-        }
-
-        internal delegate List<GenericMenu.MenuItem> GetMenuItemsDelegate(UnityGenericMenu genericMenu);
-
-        internal static GetMenuItemsDelegate GetMenuItems { get; set; }
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:89a129d921ce17b42c615af9d0a0e303f60e1bcf5842bf6fed911e19f8a3f253
+size 555

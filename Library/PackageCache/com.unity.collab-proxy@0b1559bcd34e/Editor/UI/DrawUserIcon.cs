@@ -1,30 +1,3 @@
-using System;
-
-using Codice.Client.Common;
-
-using Unity.PlasticSCM.Editor.UI.Avatar;
-
-using UnityEngine;
-
-namespace Unity.PlasticSCM.Editor.UI
-{
-    internal static class DrawUserIcon
-    {
-        internal static void ForPendingChangesTab(
-            ResolvedUser currentUser,
-            Action avatarLoadedAction)
-        {
-            Rect rect = GUILayoutUtility.GetRect(28f, 28f, GUILayout.ExpandWidth(false));
-
-            if (currentUser == null)
-            {
-                GUI.DrawTexture(rect, Images.GetEmptyGravatar());
-                return;
-            }
-
-            GUI.Label(rect, new GUIContent(
-                GetAvatar.ForEmail(currentUser.Name, avatarLoadedAction),
-                currentUser.Name));
-        }
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:02e12601e6bb7302350e318855191fb689bc7e9adf9b707d5f8162b7123dff7e
+size 747

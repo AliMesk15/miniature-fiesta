@@ -1,25 +1,3 @@
-﻿using System;
-
-namespace Unity.CodeEditor.Document
-{
-    internal class DocumentChangedEventArgs : EventArgs
-    {
-        /// <summary>
-        /// Gets the old TextDocument.
-        /// </summary>
-        internal TextDocument OldDocument { get; private set; }
-        /// <summary>
-        /// Gets the new TextDocument.
-        /// </summary>
-        internal TextDocument NewDocument { get; private set; }
-
-        /// <summary>
-        /// Provides data for the <see cref="ITextEditorComponent.DocumentChanged"/> event.
-        /// </summary>
-        internal DocumentChangedEventArgs(TextDocument oldDocument, TextDocument newDocument)
-        {
-            OldDocument = oldDocument;
-            NewDocument = newDocument;
-        }
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:d9e179842b03985078e7f3da31616962cc6247fe74ad0305d78b69ea808e7962
+size 752

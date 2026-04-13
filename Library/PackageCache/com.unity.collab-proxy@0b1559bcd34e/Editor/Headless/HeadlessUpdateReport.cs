@@ -1,19 +1,3 @@
-using System.Collections;
-
-using Codice.CM.Common;
-using PlasticGui.WorkspaceWindow.Update;
-using Unity.PlasticSCM.Editor.Developer.UpdateReport;
-
-namespace Unity.PlasticSCM.Editor.Headless
-{
-    internal class HeadlessUpdateReport : IUpdateReport
-    {
-        void IUpdateReport.Show(WorkspaceInfo wkInfo, IList reportLines)
-        {
-            UpdateReportDialog.ShowReportDialog(
-                wkInfo,
-                reportLines,
-                null);
-        }
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:1b81928e64a3a905f20ab163ef78e9230d1482c2ae856ec0d540182c18179fec
+size 480

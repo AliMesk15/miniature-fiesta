@@ -1,23 +1,3 @@
-﻿namespace Unity.PlasticSCM.Editor.UnityInternals.UnityEditor
-{
-    internal struct SavedGUIState
-    {
-        internal object InternalObject { get; }
-
-        internal SavedGUIState(object savedGuiState)
-        {
-            InternalObject = savedGuiState;
-        }
-
-        internal void ApplyAndForget()
-        {
-            ApplyAndForgetInternal(this);
-        }
-
-        internal delegate SavedGUIState CreateDelegate();
-        internal static CreateDelegate Create { get; set; }
-
-        internal delegate void ApplyAndForgetDelegate(SavedGUIState savedGUIState);
-        internal static ApplyAndForgetDelegate ApplyAndForgetInternal { get; set; }
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:5d427df339f743e1ea49d1f8ec2cec8d13ffe048ca0eff91e1476b97a101a2e1
+size 670

@@ -1,29 +1,3 @@
-using UnityEditor;
-using UnityEngine;
-
-namespace Unity.PlasticSCM.Editor.UI
-{
-    internal static class DrawActionToolbar
-    {
-        internal static void Begin()
-        {
-            Rect result = GUILayoutUtility.GetRect(0, 1, GUILayout.ExpandWidth(true));
-            EditorGUI.DrawRect(result, UnityStyles.Colors.BarBorder);
-
-            EditorGUILayout.BeginVertical(UnityStyles.ActionToolbar);
-            GUILayout.FlexibleSpace();
-
-            EditorGUILayout.BeginHorizontal();
-        }
-
-        internal static void End()
-        {
-            GUILayout.FlexibleSpace();
-
-            EditorGUILayout.EndHorizontal();
-
-            GUILayout.FlexibleSpace();
-            EditorGUILayout.EndVertical();
-        }
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:6f730fc04d210dd33e457f14572a398b3b1fd34ff05fb5d1f13b470a6e31ed52
+size 731

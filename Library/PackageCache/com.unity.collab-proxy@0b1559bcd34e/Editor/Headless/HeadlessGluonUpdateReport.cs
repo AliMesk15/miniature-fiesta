@@ -1,22 +1,3 @@
-using System.Collections.Generic;
-
-using Codice.CM.Common;
-using GluonGui.WorkspaceWindow.Views.WorkspaceExplorer.Explorer;
-using PlasticGui.Gluon;
-using Unity.PlasticSCM.Editor.Gluon.UpdateReport;
-
-namespace Unity.PlasticSCM.Editor.Headless
-{
-    internal class HeadlessGluonUpdateReport : IUpdateReport
-    {
-        void IUpdateReport.AppendReport(string updateReport) { }
-
-        UpdateReportResult IUpdateReport.ShowUpdateReport(
-            WorkspaceInfo wkInfo,
-            List<ErrorMessage> errors)
-        {
-            return UpdateReportDialog.ShowUpdateReport(
-                wkInfo, errors, null);
-        }
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:5d4f7ea62a4dd5be179984a6caab399a4430f5502d5af5013bd73d88cd49ec99
+size 632

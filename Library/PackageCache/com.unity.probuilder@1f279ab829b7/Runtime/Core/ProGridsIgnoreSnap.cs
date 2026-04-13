@@ -1,29 +1,3 @@
-using UnityEngine;
-using System;
-
-namespace UnityEngine.ProBuilder
-{
-    /// <inheritdoc />
-    /// <summary>
-    /// ProGridsNoSnapAttribute tells ProGrids to skip snapping on this object.
-    /// </summary>
-    /// <remarks>
-    /// This exists only as a stub for the ProGrids defined attribute.
-    /// </remarks>
-    [AttributeUsage(AttributeTargets.Class, AllowMultiple = false, Inherited = true)]
-    sealed class ProGridsNoSnapAttribute : Attribute
-    {
-    }
-
-    /// <inheritdoc />
-    /// <summary>
-    /// ProGridsConditionalSnapAttribute tells ProGrids to check IsSnapEnabled function on this object.
-    /// </summary>
-    /// <remarks>
-    /// This exists only as a stub for the ProGrids defined attribute.
-    /// </remarks>
-    [AttributeUsage(AttributeTargets.Class, AllowMultiple = false, Inherited = true)]
-    sealed class ProGridsConditionalSnapAttribute : Attribute
-    {
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:c67d5798e17dac7cd8a3cf450e03b343d8112673d4f402172af914676cd664c5
+size 903

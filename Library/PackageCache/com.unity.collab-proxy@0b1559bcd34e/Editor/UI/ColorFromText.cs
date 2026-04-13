@@ -1,24 +1,3 @@
-using System.Linq;
-using UnityEngine;
-
-namespace Unity.PlasticSCM.Editor.UI
-{
-    internal static class ColorFromText
-    {
-        internal static Color Get(string text, Color[] colors)
-        {
-            int index = 0;
-
-            if (!string.IsNullOrEmpty(text))
-            {
-                int value = text.Select(x => (int)x).Sum();
-                index = value % (colors.Length - 1);
-            }
-
-            if (index >= 0 && index <= colors.Length - 1)
-                return colors[index];
-
-            return colors[0];
-        }
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:f3241df3d681765f65ea942302b9495699c531bf0aac5f57acf04553051a29c9
+size 557

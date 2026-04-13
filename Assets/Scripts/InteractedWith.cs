@@ -1,32 +1,3 @@
-using EJETAGame;
-using System;
-using System.Collections;
-using System.Collections.Generic;
-using UnityEngine;
-
-public class InteractedWith : MonoBehaviour
-{
-    new Vector3 SizeDoubled;
-    [SerializeField] GameObject barrier;
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-        InteractionTEST interactionTEST = GetComponent<InteractionTEST>();
-        interactionTEST.Interacted += InteractionTEST_Interacted;
-        SizeDoubled = transform.localScale * 2;
-    }
-
-    private void InteractionTEST_Interacted(object sender, EventArgs e)
-    {
-        Debug.Log("Interacted");
-        transform.localScale = SizeDoubled;
-        barrier.SetActive(false);
-    }
-
-    //private void IW_OnInteract
-    // Update is called once per frame
-    void Update()
-    {
-        
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:42b7781899752c8d9a5e6cf5a26f63180c8246ca0ae70e59b7964f9b830f59e6
+size 887

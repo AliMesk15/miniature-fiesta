@@ -1,21 +1,3 @@
-﻿namespace Unity.PlasticSCM.Editor.UI
-{
-    internal static class UnityMenuItem
-    {
-        internal static string GetText(string menuName, string subMenuName)
-        {
-            if (string.IsNullOrEmpty(menuName))
-                return subMenuName;
-
-            return string.Format("{0}{1}{2}", menuName, SEPARATOR, subMenuName);
-        }
-
-        internal static string EscapedText(string menuName)
-        {
-            return menuName.Replace(SEPARATOR, ESCAPED_SEPARATOR);
-        }
-
-        const string SEPARATOR = "/";
-        const string ESCAPED_SEPARATOR = "\u200A\u2215\u200A";
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:a29a82f422004962de0dd7a414593fc0e4007961ab4cc9a5275ee15438e0d78e
+size 608

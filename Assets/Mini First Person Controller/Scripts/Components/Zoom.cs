@@ -1,31 +1,3 @@
-﻿using UnityEngine;
-
-[ExecuteInEditMode]
-public class Zoom : MonoBehaviour
-{
-    Camera camera;
-    public float defaultFOV = 60;
-    public float maxZoomFOV = 15;
-    [Range(0, 1)]
-    public float currentZoom;
-    public float sensitivity = 1;
-
-
-    void Awake()
-    {
-        // Get the camera on this gameObject and the defaultZoom.
-        camera = GetComponent<Camera>();
-        if (camera)
-        {
-            defaultFOV = camera.fieldOfView;
-        }
-    }
-
-    void Update()
-    {
-        // Update the currentZoom and the camera's fieldOfView.
-        currentZoom += Input.mouseScrollDelta.y * sensitivity * .05f;
-        currentZoom = Mathf.Clamp01(currentZoom);
-        camera.fieldOfView = Mathf.Lerp(defaultFOV, maxZoomFOV, currentZoom);
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:a29e03f41d0fc9a6e78924e3517e94e6bdcfb75a6b23eea19c7c8d65982d8563
+size 797

@@ -1,18 +1,3 @@
-using System;
-using UnityEngine;
-
-namespace Unity.PlasticSCM.Editor.Views.BranchExplorer.Drawing.Shapes.Connections
-{
-    internal static class Degrees
-    {
-        internal static float ToRadians(float angle)
-        {
-            return (Mathf.PI / 180) * angle;
-        }
-
-        internal static float FromRadians(float radians)
-        {
-            return radians * (180 / Mathf.PI);
-        }
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:2be3db208dac029b01238592b584a459967dd4b64bb95ff69a2f9445b5d1b9b4
+size 409

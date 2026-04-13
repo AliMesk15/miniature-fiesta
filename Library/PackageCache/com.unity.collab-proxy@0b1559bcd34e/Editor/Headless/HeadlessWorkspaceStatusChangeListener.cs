@@ -1,30 +1,3 @@
-using System;
-
-using PlasticGui.Gluon;
-using Unity.PlasticSCM.Editor.UI;
-
-namespace Unity.PlasticSCM.Editor.Headless
-{
-    internal class HeadlessWorkspaceStatusChangeListener : IWorkspaceStatusChangeListener
-    {
-        internal HeadlessWorkspaceStatusChangeListener(Action refreshWorkspaceWorkingInfo)
-        {
-            mRefreshWorkspaceWorkingInfo = refreshWorkspaceWorkingInfo;
-        }
-
-        void IWorkspaceStatusChangeListener.OnWorkspaceStatusChanged()
-        {
-            UVCSWindow window = GetWindowIfOpened.UVCS();
-
-            if (window == null)
-            {
-                mRefreshWorkspaceWorkingInfo();
-                return;
-            }
-
-            window.IWorkspaceStatusChangeListener.OnWorkspaceStatusChanged();
-        }
-
-        readonly Action mRefreshWorkspaceWorkingInfo;
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:dc601a6319950ad65f2b94af05846c25d636c2f99e12f42c1b9d5b96f6469ed0
+size 823

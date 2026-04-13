@@ -1,27 +1,3 @@
-using System;
-using Codice.CM.Common;
-using Codice.CM.Common.Mount;
-using UnityEngine;
-
-namespace Unity.PlasticSCM.Editor.Inspector.Properties
-{
-    internal class SelectedRepObjectInfoData : ScriptableObject
-    {
-        internal RepObjectInfo ObjectInfo { get; private set; }
-        internal RepositorySpec RepSpec { get; private set; }
-        internal MountPointWithPath MountPoint { get; private set; }
-
-        internal static SelectedRepObjectInfoData Create(
-            RepObjectInfo objectInfo,
-            RepositorySpec repSpec,
-            MountPointWithPath mountPoint = null)
-        {
-            SelectedRepObjectInfoData result = CreateInstance<SelectedRepObjectInfoData>();
-            result.ObjectInfo = objectInfo;
-            result.RepSpec = repSpec;
-            result.MountPoint = mountPoint;
-
-            return result;
-        }
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:f683dfc1e2ac3ef6d5274a55cf824309bf2bc50df3085eecbd5298f4088b9319
+size 867

@@ -1,22 +1,3 @@
-namespace UnityEngine.ProBuilder
-{
-	/// <summary>
-	/// Defines how the Shift key modifies the selection when drag-selecting mesh elements.
-	/// </summary>
-	/// <remarks>Editor only.</remarks>
-	public enum SelectionModifierBehavior
-	{
-		/// <summary>
-		/// Always add to the selection.
-		/// </summary>
-		Add,
-		/// <summary>
-		/// Always subtract from the selection.
-		/// </summary>
-		Subtract,
-		/// <summary>
-		/// Invert the selected faces (default).
-		/// </summary>
-		Difference
-	}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:a746354808082e86c7e30d8d67a1faf9e69a52e2693c3ee8caa980d9874d5e88
+size 490

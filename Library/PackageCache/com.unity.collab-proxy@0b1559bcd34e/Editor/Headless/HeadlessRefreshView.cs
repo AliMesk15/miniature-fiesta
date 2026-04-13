@@ -1,18 +1,3 @@
-using PlasticGui;
-using Unity.PlasticSCM.Editor.UI;
-
-namespace Unity.PlasticSCM.Editor.Headless
-{
-    internal class HeadlessRefreshView : IRefreshView
-    {
-        void IRefreshView.ForType(ViewType viewType)
-        {
-            UVCSWindow window = GetWindowIfOpened.UVCS();
-
-            if (window == null)
-                return;
-
-            window.IRefreshView.ForType(viewType);
-        }
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:64a628710ad2322fe572dcea7c0be396d3f17847f298fb86046359bcaf1200b4
+size 406

@@ -1,28 +1,3 @@
-using System;
-using UnityEditor;
-using UnityEditor.SettingsManagement;
-
-namespace UnityEditor.ProBuilder
-{
-    static class ProBuilderSettingsProvider
-    {
-        const string k_PreferencesPath = "Preferences/ProBuilder";
-
-        [SettingsProvider]
-        static SettingsProvider CreateSettingsProvider()
-        {
-            var provider = new UserSettingsProvider(k_PreferencesPath,
-                ProBuilderSettings.instance,
-                new[] { typeof(ProBuilderSettingsProvider).Assembly });
-
-            ProBuilderSettings.instance.afterSettingsSaved += () =>
-            {
-                if(ProBuilderEditor.instance != null)
-                    ProBuilderEditor.ReloadSettings();
-                Experimental.AfterSettingsSaved();
-            };
-
-            return provider;
-        }
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:961890bce6f90cbce8740be0873fd48cb2dd447bc5cde9539005a3267bf5de81
+size 813

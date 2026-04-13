@@ -1,25 +1,3 @@
-{
-    "name": "Unity.AI.Navigation.Editor",
-    "rootNamespace": "",
-    "references": [
-        "GUID:8c4dd21966739024fbd72155091d199e",
-        "GUID:c57630adab7a340ec94f10e4fcac12f1"
-    ],
-    "includePlatforms": [
-        "Editor"
-    ],
-    "excludePlatforms": [],
-    "allowUnsafeCode": false,
-    "overrideReferences": false,
-    "precompiledReferences": [],
-    "autoReferenced": true,
-    "defineConstraints": [],
-    "versionDefines": [
-        {
-            "name": "Unity",
-            "expression": "6000.0.22",
-            "define": "OVERLAY_REFRESH_API"
-        }
-    ],
-    "noEngineReferences": false
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:8bb2c9ff5df9d01d6cc276dafa58cf813c050f2ec2797f374f60adafd52a15cb
+size 620

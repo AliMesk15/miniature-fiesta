@@ -1,17 +1,3 @@
-using UnityEngine.UIElements;
-
-namespace Unity.PlasticSCM.Editor.UI.UIElements
-{
-    internal static class MouseEvents
-    {
-        internal static bool IsRightButtonPressed(PointerDownEvent evt)
-        {
-            return IsRightButtonPressed(evt.button);
-        }
-
-        internal static bool IsRightButtonPressed(int button)
-        {
-            return button == UnityConstants.RIGHT_MOUSE_BUTTON;
-        }
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:93bd35b395de9d7efd2aab3e30923910224dee5b9156d433fc257b492904b9de
+size 425

@@ -1,24 +1,3 @@
-using UnityEditor;
-using UnityEngine.UIElements;
-
-namespace Unity.CodeEditor.Utils
-{
-    internal static class CursorExtensions
-    {
-        internal static void SetMouseCursor(this VisualElement visualElement, MouseCursor mouseCursor)
-        {
-            var cursor = new Cursor();
-            var prop = typeof(Cursor).GetProperty("defaultCursorId",
-                System.Reflection.BindingFlags.Instance | System.Reflection.BindingFlags.NonPublic);
-
-            if (prop != null)
-            {
-                object boxed = cursor;
-                prop.SetValue(boxed, (int)mouseCursor);
-                cursor = (Cursor)boxed;
-            }
-
-            visualElement.style.cursor = new StyleCursor(cursor);
-        }
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:dd91510b2b1da762f80ce4ae5a109a44737a2627e238c4f7513836a56601e69a
+size 734

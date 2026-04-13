@@ -1,13 +1,3 @@
-using System.IO;
-
-namespace Unity.PlasticSCM.Editor.AssetUtils
-{
-    internal static class ProjectPath
-    {
-        internal static string Get()
-        {
-            return Path.GetDirectoryName(AssetsPath.GetFullPath.ForPath(
-                ApplicationDataPath.Get()));
-        }
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:e291bcdbd1fb5011506a6fe30a3857b0a059c8e923cfd120e51bf54767694e40
+size 292

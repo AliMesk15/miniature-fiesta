@@ -1,30 +1,3 @@
-using UnityEngine;
-using System.Collections;
-
-namespace UnityEngine.ProBuilder
-{
-    sealed class MeshHandle
-    {
-        Transform m_Transform;
-        Mesh m_Mesh;
-
-        public Mesh mesh
-        {
-            get { return m_Mesh; }
-        }
-
-        public MeshHandle(Transform transform, Mesh mesh)
-        {
-            m_Transform = transform;
-            m_Mesh = mesh;
-        }
-
-        public void DrawMeshNow(int submeshIndex)
-        {
-            if (m_Transform == null || m_Mesh == null)
-                return;
-
-            Graphics.DrawMeshNow(m_Mesh, m_Transform.localToWorldMatrix, submeshIndex);
-        }
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:173b32eb2e59c747a5b4427300f4fdabc91f97c2258a58e629fdb82f8ad77c61
+size 638

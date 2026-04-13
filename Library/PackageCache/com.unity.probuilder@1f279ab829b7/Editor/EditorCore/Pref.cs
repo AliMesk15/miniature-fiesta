@@ -1,19 +1,3 @@
-using UnityEditor.SettingsManagement;
-
-namespace UnityEditor.ProBuilder
-{
-    sealed class Pref<T> : UserSetting<T>
-    {
-        public Pref(string key, T value, SettingsScope scope = SettingsScope.Project)
-            : base(ProBuilderSettings.instance, key, value, scope)
-        {}
-
-        public Pref(Settings settings, string key, T value, SettingsScope scope = SettingsScope.Project)
-            : base(settings, key, value, scope) {}
-
-        public static implicit operator T(Pref<T> pref)
-        {
-            return pref.value;
-        }
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:a4776c6d524877b00401b1cf13bd0c6dd7145a401c0b07eea44d997f11f40081
+size 559

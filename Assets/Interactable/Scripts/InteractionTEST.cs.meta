@@ -1,18 +1,3 @@
-fileFormatVersion: 2
-guid: 3929e10fbe2bfdb48867324501dfe906
-MonoImporter:
-  externalObjects: {}
-  serializedVersion: 2
-  defaultReferences: []
-  executionOrder: 0
-  icon: {instanceID: 0}
-  userData: 
-  assetBundleName: 
-  assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 303971
-  packageName: Interaction System - Effortless Integration
-  packageVersion: 1.0
-  assetPath: Assets/Interactable/Scripts/InteractionTEST.cs
-  uploadId: 720539
+version https://git-lfs.github.com/spec/v1
+oid sha256:b2e0ae552763219b5aa3a9e15cac6faf7f8f64705d0c4382c05f4d8598345147
+size 459

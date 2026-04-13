@@ -1,18 +1,3 @@
-using System.Reflection;
-using UnityEngine;
-using UnityEngine.ProBuilder;
-
-namespace UnityEditor.ProBuilder
-{
-    static class Version
-    {
-        internal static bool TryGetPackageVersion(out SemVer version)
-        {
-            version = new SemVer();
-
-            var assembly = Assembly.GetExecutingAssembly();
-            var info = PackageManager.PackageInfo.FindForAssembly(assembly);
-            return SemVer.TryGetVersionInfo(info.version, out version);
-        }
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:725e7590832f254e1ab8ecc30703773dc45234fce430c45bfa279631acb63976
+size 485

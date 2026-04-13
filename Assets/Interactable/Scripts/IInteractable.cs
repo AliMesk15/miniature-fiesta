@@ -1,14 +1,3 @@
-
-namespace EJETAGame {
-
-    using System.Collections;
-    using System.Collections.Generic;
-    using UnityEngine;
-    public interface IInteractable
-    {
-        void Interact(); //Called when we want to interact with the gameobject, eg. when clicking a button;
-        void OnInteractEnter(); //Called when detection with the object starts;
-        void OnInteractExit();  //Called when detection with the object ends;
-    }
-}
-
+version https://git-lfs.github.com/spec/v1
+oid sha256:5a0d151986a8423018ed37623e2122e0ad3352f07b68127f7db9fcc0c3cf826e
+size 445

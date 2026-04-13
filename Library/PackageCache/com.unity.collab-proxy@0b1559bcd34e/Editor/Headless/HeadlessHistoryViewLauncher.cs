@@ -1,24 +1,3 @@
-using Codice.CM.Common;
-
-using PlasticGui;
-
-namespace Unity.PlasticSCM.Editor.Headless
-{
-    internal class HeadlessHistoryViewLauncher : IHistoryViewLauncher
-    {
-        internal HeadlessHistoryViewLauncher(UVCSPlugin uvcsPlugin)
-        {
-            mUVCSPlugin = uvcsPlugin;
-        }
-
-        void IHistoryViewLauncher.ShowHistoryView(
-            RepositorySpec repSpec, long itemId, string path, bool isDirectory)
-        {
-            UVCSWindow window = SwitchUVCSPlugin.OnIfNeeded(mUVCSPlugin);
-
-            window.IHistoryViewLauncher.ShowHistoryView(repSpec, itemId, path, isDirectory);
-        }
-
-        readonly UVCSPlugin mUVCSPlugin;
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:36209e818668ee6b9c8fe967c75764b51c31d980ca9f5527a51f897e901b1c5f
+size 661

@@ -1,27 +1,3 @@
-namespace Unity.PlasticSCM.Editor.Views.BranchExplorer.Drawing.Shapes.Colors
-{
-    internal static class BrExDashes
-    {
-        internal static float[] GetParentLinkDashPattern(bool isRelevant)
-        {
-            return isRelevant ?
-                RelevantParentLink : null;
-        }
-
-        internal static float[] GetMergeLinkDashPattern(bool isPendingMergeLink)
-        {
-            return isPendingMergeLink ?
-                PendingMergeLink : null;
-        }
-
-        internal static float[] GetChangesetDashPattern(bool isCheckoutChangeset)
-        {
-            return isCheckoutChangeset ?
-                CheckoutChangeset : null;
-        }
-
-        static float[] RelevantParentLink = new float[] { 7, 2 };
-        static float[] PendingMergeLink = new float[] { 4, 5 };
-        static float[] CheckoutChangeset = new float[] { 9, 3 };
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:ce71d36c891cca9467d18bf32146541732147c5128e731c1b84455a53473fc37
+size 864

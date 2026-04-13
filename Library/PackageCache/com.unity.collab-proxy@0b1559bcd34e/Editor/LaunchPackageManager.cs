@@ -1,33 +1,3 @@
-using System;
-
-using UnityEditor.PackageManager.UI;
-using UnityEngine;
-
-namespace Unity.PlasticSCM.Editor
-{
-    internal static class LaunchPackageManager
-    {
-        internal static void Open(string packageName)
-        {
-            try
-            {
-                Window.Open(packageName);
-            }
-            catch (Exception ex)
-            {
-                Debug.LogWarning(
-                    string.Format("Unable to select package '{0}' in Package Manager: {1}",
-                        packageName, ex.Message));
-            }
-        }
-
-        internal static void AddByName(string packageName, string packageVersion)
-        {
-            Open(packageName);
-
-            const string upmUrl = "com.unity3d.kharma:upmpackage/";
-            string url = string.Format("{0}{1}@{2}", upmUrl, packageName, packageVersion);
-            Application.OpenURL(url);
-        }
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:af10560e51323568f941f1fa5a866b36dde1af2f7882d4e5f79b8fcc3f278933
+size 899
